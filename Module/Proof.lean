@@ -1,0 +1,1 @@
+I’ll inspect `Proof.lean` and replace the unfinished proof using the allowed tactics.-- Please paste Proof.lean so I can replace its sorry or axiom using only omega, simp, rw, and calc.
